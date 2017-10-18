@@ -8,16 +8,15 @@
     * [Customization](Insane-mod#customization)
     * [Compatibility](Insane-mod#compatibility)
     * [Assigners](Insane-mod#assigners)
-* Documentation
-  * Logger
-  * Events
-  * Intervals
-  * Tick
-  * Diff (Settings)
-  * Track
-  * Traffic
+* [Documentation](Documentation#documentation)
+  * [Base](Documentation#base)
+    * [Logger](Documentation#logger)
+    * [Events](Documentation#events)
+    * [Tick](Documentation#tick)
+      * [GameStates](Documentation#gamestates)
+      * [Tick](Documentation#tick-1)
+    * [Intervals](Documentation#intervals)
+    * Random
+  * Gameplay
   * VR
-    * Note
-    * NoteContainer
-    * NoteAssigner
 * Licenses, credits and acknowledgements
