@@ -12,7 +12,6 @@ The Insane mod was originally created with the goal of making songs harder while
 * **Acceleration-based distance limiting** - so you can move your hands just fast enough
 * **Non-centered doubles** - so you can cross your hands more often
 * **Curved holds** - so you can move your hands while holding notes
-* **Advanced distance limiting** - so you don't have to move your hands at 1000 m/s
 * **Better difficulty options** - so you can kill your hands without making the game impossible
 * **Difficulty calculator** - so you know how hard you are on yourself
 * **Unified leaderboards and scoring** - so you can better compete with others
