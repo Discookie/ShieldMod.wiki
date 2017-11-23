@@ -124,5 +124,5 @@ A mod written for **Audioshield**, by *Dylan Fitterer*
 A special thank you to:
 * Zekses and Flatlander57 for their help in modding, and testing!
 * [Ruirize](https://www.twitch.tv/ruirize) for providing inspiration and immense support!
-* The creators of [Even Harder](https://redd.it/4hzyk2), [Expert](https://redd.it/4ihq7m), and [Workout](https://redd.it/4pyiuv) mods for their pioneering efforts
+* The creators of [Even Harder](https://redd.it/4hzyk2), [Expert](https://redd.it/4ihq7m), and [Workout](https://redd.it/4pyiuv) mods for their pioneering efforts!
 * Dylan for answering more obscure questions and implementing needed features!
