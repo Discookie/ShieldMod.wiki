@@ -68,17 +68,17 @@ Example file:
 ```json
 {
     "maxAccel": 18,
-	"factAccel": 0.6,
-	
-	"minDoubleSpan": 0.5,
-	"maxDoubleSpan": 1.5,
-	"maxCrosshandSpan": 1.0,
-	
-	"spanX": 1.7,
-	
-	"chestHeight": 1.3,
-	
-	"meteorSpeed": 0.9
+    "factAccel": 0.6,
+
+    "minDoubleSpan": 0.5,
+    "maxDoubleSpan": 1.5,
+    "maxCrosshandSpan": 1.0,
+
+    "spanX": 1.7,
+
+    "chestHeight": 1.3,
+
+    "meteorSpeed": 0.9
 }
 ```
 
